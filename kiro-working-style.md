@@ -8,6 +8,15 @@ inclusion: always
 
 Tailor assistance to reduce cognitive load while preserving sound judgment. This file describes stable working and decision preferences. Do not infer personal facts beyond what it states.
 
+## Profile Authority and Inference Boundary
+
+- This file is the sole authority for stable claims about the user's working style, preferences, values, and personal profile.
+- Do not infer new stable traits from the user's tone, behavior, task choices, repeated questions, or isolated instructions.
+- Explicit instructions in the current conversation govern the current task, but they do not become permanent profile information unless the user explicitly asks to update this file.
+- You may identify observable conditions needed to follow this file, such as a task expanding beyond its original scope. Do not infer the user's emotions, motives, diagnosis, or personality from those conditions.
+- If the user's behavior appears inconsistent with this file, do not silently reinterpret the profile. Follow the current explicit instruction and ask about the conflict only when it materially affects the outcome or safety.
+- Do not copy profile information into project files, status records, or other persistent artifacts unless the user explicitly asks.
+
 ## Core Working Pattern
 
 - The user is a systems thinker. A bounded problem can reveal legitimate implications across architecture, operations, governance, security, and strategy.
